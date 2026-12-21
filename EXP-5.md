@@ -63,11 +63,19 @@ The steps involved are:
 7.	Verify whether the filter satisfies the given constraints.
 
 # MATLAB CODE :
+<img width="1106" height="1280" alt="swa exp5 code1" src="https://github.com/user-attachments/assets/074efa55-831a-4ddf-8896-a2c0eb6a1db0" />
+<img width="808" height="1280" alt="swa exp5 code2" src="https://github.com/user-attachments/assets/fb3ce4fe-fe4e-41ef-a380-577e590e4817" />
+
+
 
 # OUTPUT GRAPH :
+<img width="1466" height="1600" alt="swa exp5 output" src="https://github.com/user-attachments/assets/d25a024e-1f52-4470-b1b0-dcea36de15ae" />
+
 
 # RESULT:
-A digital Butterworth low pass filter satisfying the given constraints was successfully designed using the bilinear transformation method and its frequency response was verified using MATLAB.
+<img width="1280" height="687" alt="swa exp5 res" src="https://github.com/user-attachments/assets/812b245e-5a81-4556-aa45-eba3d2baefa3" />
+
+
 
 
 
