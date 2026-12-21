@@ -51,9 +51,19 @@ Twiddle factors are applied after subtraction
 6)Stop the program
 
 # MATLAB CODE :
+<img width="1578" height="1600" alt="swa exp4 code1" src="https://github.com/user-attachments/assets/de329e06-673c-4656-a4e3-210147a1887c" />
+<img width="800" height="1280" alt="swa exp4 code2" src="https://github.com/user-attachments/assets/01fe8d48-e08a-4692-ad87-a352681fcdab" />
+<img width="1593" height="1600" alt="swa exp4 code 3" src="https://github.com/user-attachments/assets/4fccafa1-4577-4f59-ad6e-8600b1ccf5e9" />
+
+
+
 
 # OUTPUT GRAPH :
+<img width="1600" height="1464" alt="swa exp4 output" src="https://github.com/user-attachments/assets/6bca343f-7f5a-42fd-9539-a069adc18b51" />
+
 
 # RESULT :
-Thus, the Fast Fourier Transform of the given discrete-time signal was successfully computed using the Radix-2 Decimation-in-Frequency (DIF) FFT algorithm in MATLAB.
+<img width="1280" height="688" alt="swa exp4 res" src="https://github.com/user-attachments/assets/c99d8bfc-fe64-429c-8cfc-6cbeec0fc6c7" />
+
+
 
