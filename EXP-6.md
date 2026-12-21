@@ -67,8 +67,16 @@ Plot magnitude and phase response.
 7)Verify that the designed filter meets the given constraints.
 
 # MATLAB CODE :
+<img width="997" height="1280" alt="swa exp6 code1" src="https://github.com/user-attachments/assets/616b8576-a978-4ff6-9ffe-abebf21ceac2" />
+<img width="854" height="1280" alt="swa exp6 code2" src="https://github.com/user-attachments/assets/22c17295-e336-413e-b1cd-aa0153ca3cf4" />
+
+
 
 # OUTPUT GRAPH :
+<img width="1582" height="1600" alt="swa exp6 output" src="https://github.com/user-attachments/assets/c6207fd4-83a2-498e-acf5-b9d6d103dd4e" />
+
 
 # RESULT:
-A digital Chebyshev low pass filter satisfying the given specifications was successfully designed using the bilinear transformation method and its frequency response was verified using MATLAB.
+<img width="1280" height="631" alt="swa exp6 res" src="https://github.com/user-attachments/assets/97be388d-adf1-4cfb-b126-85928ff1f320" />
+
+
